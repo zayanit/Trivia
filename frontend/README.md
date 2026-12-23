@@ -6,8 +6,10 @@
 
 ### Installing Dependencies
 
-1. **Installing Node and NPM**<br>
-This project depends on Nodejs and Node Package Manager (NPM). Before continuing, you must download and install Node (the download includes NPM) from [https://nodejs.com/en/download](https://nodejs.org/en/download/).
+1. **Install Node.js and npm**<br>
+   The frontend supports **Node.js 20.x starting at 20.19.0, or Node.js 22.12.0 and later**. Install a [current Node.js LTS release](https://nodejs.org/en/download/) with npm and check your version with `node --version`.
+
+   npm normally warns about an unsupported Node.js version and continues installing. On Node.js 20.18.x, 21.x, and 22.0–22.11, `npm start` and `npm run build` can fail with `ERR_REQUIRE_ESM` because SVGO uses CommonJS `require()` to load the ES module `css-select` while processing SVG imports.
 
 2. **Installing project dependencies**<br>
 This project uses NPM to manage software dependencies. NPM Relies on the package.json file located in the `frontend` directory of this repository. After cloning, open your terminal and run:
