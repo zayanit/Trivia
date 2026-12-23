@@ -33,6 +33,8 @@ The [./backend](https://github.com/udacity/FSND/blob/master/projects/02_trivia_a
 
 ### Frontend
 
+The frontend requires **Node.js 20.19.0 or later**. See the [frontend setup instructions](./frontend/README.md#installing-dependencies).
+
 The [./frontend](https://github.com/udacity/FSND/blob/master/projects/02_trivia_api/starter/frontend/README.md) directory contains a complete React frontend to consume the data from the Flask server. If you have prior experience building a frontend application, you should feel free to edit the endpoints as you see fit for the backend you design. If you do not have prior experience building a frontend application, you should read through the frontend code before starting and make notes regarding:
 
 1. What are the end points and HTTP methods the frontend is expecting to consume?
